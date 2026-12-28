@@ -1,4 +1,9 @@
 {
+  "1912": {
+    "network": "cointmu",
+    "ArisanChain": "0xf9a663Db2B7991C195831e524d5b9Cd98E185615",
+    "deployBlock": 722079
+  },
   "31337": {
     "network": "localhost",
     "ArisanChain": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
