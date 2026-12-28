@@ -9,8 +9,6 @@ Website arisan berbasis blockchain. Iuran dan jaminan disimpan smart contract, p
 
 Tugas Mata Kuliah Blockchain, Program Studi Teknologi Informasi, Universitas Muhammadiyah Yogyakarta, Kelompok 5.
 
-![Arisan yang sudah selesai di jaringan CointMU](docs/screenshot/cointmu-selesai.png)
-
 ## Status
 
 | Bagian | Status |
@@ -83,10 +81,6 @@ Yang diundi adalah urutan menerima pot. Kalau semua anggota membayar, jumlah yan
 | Buat grup | `/app.html#/groups/new` | Form aturan grup dan ringkasannya |
 | Detail grup | `/app.html#/groups/1` | Fase, sisa waktu, pot, status anggota, dan tombol aksi |
 | Riwayat | `/app.html#/history` | Daftar kejadian beserta hash transaksinya |
-
-| Fase commit | Riwayat di CointMU |
-|---|---|
-| ![Detail grup saat fase commit](docs/screenshot/detail-commit.png) | ![Halaman Riwayat di jaringan CointMU](docs/screenshot/cointmu-riwayat.png) |
 
 ## Cara kerja arisan
 
