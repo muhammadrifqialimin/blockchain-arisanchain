@@ -9,6 +9,17 @@ Website arisan berbasis blockchain. Iuran dan jaminan disimpan smart contract, p
 
 Tugas Mata Kuliah Blockchain, Program Studi Teknologi Informasi, Universitas Muhammadiyah Yogyakarta, Kelompok 5.
 
+## Anggota Kelompok 5
+
+| NIM | Nama |
+|---|---|
+| 20230140147 | Muhammad Rifqi Alimin |
+| 20230140148 | Syandy Arda Syahnuari |
+| 20230140068 | Wahyu Agung Prasetyo |
+| 20230140057 | Ahmad Ajo Pratama |
+| 20230140215 | Junior Ahmad Faisal |
+| 20240140199 | Naufal Fazhila Zulkarnain |
+
 ## Status
 
 | Bagian | Status |
@@ -42,7 +53,6 @@ Alamat smart contract di CointMU (chain ID 1912):
 13. [Pengujian](#pengujian)
 14. [Kalau ada masalah](#kalau-ada-masalah)
 15. [Keterbatasan](#keterbatasan)
-16. [Anggota Kelompok 5](#anggota-kelompok-5)
 
 ## Masalah dan solusinya
 
@@ -486,14 +496,3 @@ Anggota terlambat, denda, dan secret yang hilang sudah dicoba lewat MetaMask di 
 - Contract yang sudah terpasang tidak bisa diubah.
 
 Rencana pengembangan: batas waktu untuk grup yang tidak penuh, perhitungan jaminan minimal otomatis, denda reveal yang bisa diatur, dan nama panggilan untuk setiap alamat.
-
-## Anggota Kelompok 5
-
-| NIM | Nama |
-|---|---|
-| 20230140147 | Muhammad Rifqi Alimin |
-| 20230140148 | Syandy Arda Syahnuari |
-| 20230140068 | Wahyu Agung Prasetyo |
-| 20230140057 | Ahmad Ajo Pratama |
-| 20230140215 | Junior Ahmad Faisal |
-| 20240140199 | Naufal Fazhila Zulkarnain |
